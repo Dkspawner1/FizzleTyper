@@ -3,8 +3,8 @@
 import "vendor:raylib"
 import "core:strings"
 
-MAX_ACTIVE_WORDS := 5
-SPAWN_RATE :: 1.74
+MAX_ACTIVE_WORDS := 6
+SPAWN_RATE :: 2.55
 
 Word :: struct{
     text: cstring,

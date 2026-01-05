@@ -4,7 +4,7 @@ import "core:os"
 import "core:strings"
 import "core:math/rand"
 import "vendor:raylib"
-import log "FizzleTyper:src/Logging"
+import log "Logging"
 
 WordBank :: struct{
     cache : [dynamic]Word,
@@ -115,6 +115,7 @@ WordBank_Render :: proc(bank: ^WordBank) {
             raylib.DrawText(remaining_ptr, (i32)(word.position.x), (i32)(word.position.y), 34, word.color)
         }
     }
+raylib.DrawFPS(500,500)
 }
 
 WordBank_Destroy :: proc(bank: ^WordBank) {
